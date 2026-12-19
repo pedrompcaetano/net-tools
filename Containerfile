@@ -1,8 +1,8 @@
-FROM alpine:3.24
+FROM alpine:3.25
 
 LABEL com.github.containers.toolbox="true" \
       name="net-toolbox" \
-      version="3.24" \
+      version="3.25" \
       usage="This image is meant to be used with the toolbox command" \
       summary="Alpine toolbox containers with network tools" \
       maintainer="Pedro Caetano <pedrompcaetano@gmail.com>"
